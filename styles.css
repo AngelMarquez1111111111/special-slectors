@@ -1,0 +1,30 @@
+li {
+  background-color: aquamarine;
+}
+
+li:hover {
+    background-color: rgb(255, 0, 98);
+    font-style: italic;
+}
+
+li:active {
+    background-color: darkolivegreen;
+    font-size: 35px;
+}
+
+li::before {
+    content: "🍆";
+}
+
+li:hover::after{
+    content: "pick me";
+    margin-left: bold;
+}
+
+li:active::after {
+    content: "yay!!!";
+}
+
+li:active::before {
+    content:"👉🏿👌🏻";
+}
